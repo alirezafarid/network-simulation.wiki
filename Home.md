@@ -21,8 +21,8 @@ Experiments
 5 Impact of Different Ratio of Major/Minor Consumers
   + Document-popularity Strategy
   + Peer-like-similarity Strategy
-  + Peer-popularity Strategy
+  + [Peer-popularity Strategy](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L146-L159)
   
 6 Impact of Mix Strategies for Major/Minor Consumers
  + Document-popularity and Peer-like-similarity Strategies
- + Peer-popularity and Peer-like-similarity Strategies
+ + [Peer-popularity and Peer-like-similarity Strategies](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L161-L170)
