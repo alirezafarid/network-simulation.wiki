@@ -5,5 +5,7 @@ open the file "Decentralized-Social-Sharing-Simulator-master/Version 1/helper-fu
 
 2. Navigate to Negative-Payoff/experiments.nls through Includes section. experiments.nls includes all the experiments listed in the previous page. 
 
-3. The setting of the experiments are written in the beginning of the experiments.nls. In order to run a particular experiment, uncomment the related lines for that experiment and modify the settings that is specified for that particular experiment.
+3. The setting of the experiments for document agents are written in the beginning of the experiments.nls. In order to run a particular experiment, uncomment the related lines for that experiment and modify the document settings that is desired for that particular experiment.
+
+ For instance to follow all the settings of the experiment X as  
 
