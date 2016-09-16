@@ -11,27 +11,37 @@ open the file "Decentralized-Social-Sharing-Simulator-master/Version 1/helper-fu
  ![Settings Example](https://github.com/alirezafarid/network-simulation/blob/master/settingsExample.png):
 
 
-1. The number of iterations and total number of peer agents are: 
+Value of topK is:
+[let k 5]
+(https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L12)
 
-* set number-of-iterations 80  
-* set number-of-agents  60 [(In source code)](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helper-functions.nls.nlogo#L86-L87 )
 
 
-2. The document settings would be: 
+1. The number of iterations and total number of peer agents are set as: 
+
+ set number-of-iterations 80  
+
+ set number-of-agents  60 [(In source code)](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helper-functions.nls.nlogo#L86-L87 )
+
+
+2. The document settings at set as: 
 
   create-documents 200 [documents-setup 1 [0]]
 
   create-documents 200 [documents-setup 1 [1]]  [In source code](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L15-L16)
 
-3.   And other agent settings would be:
+3.   And other agent settings are set as :
  
 + For setting 1:
+
    create-peer-popularity-profiles 42 [profiles-setup k m 1 [1] green]
+
    create-peer-similarity-profiles 18 [profiles-setup k m 1 [0] green]
  
 + For setting 2: 
 
     create-peer-similarity-profiles 42 [profiles-setup k m 1 [1] green]
+
     create-peer-popularity-profiles 18 [profiles-setup k m 1 [0] black] [In source code](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L160-L169)
 
 
