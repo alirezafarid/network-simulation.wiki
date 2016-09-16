@@ -32,9 +32,7 @@ open the file "Decentralized-Social-Sharing-Simulator-master/Version 1/helper-fu
 + For setting 2: 
 
     create-peer-similarity-profiles 42 [profiles-setup k m 1 [1] green]
-    create-peer-popularity-profiles 18 [profiles-setup k m 1 [0] black]
-
-[In source code](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L160-L169)
+    create-peer-popularity-profiles 18 [profiles-setup k m 1 [0] black] [In source code](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L160-L169)
 
 
 
