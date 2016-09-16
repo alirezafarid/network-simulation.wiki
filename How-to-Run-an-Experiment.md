@@ -12,18 +12,16 @@ open the file "Decentralized-Social-Sharing-Simulator-master/Version 1/helper-fu
 
 
 1. The number of iterations and total number of peer agents are: 
-[set number-of-agents  60
-  set number-of-iterations 80](
-https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helper-functions.nls.nlogo#L86-L87) 
 
+* set number-of-iterations 80  
+* set number-of-agents  60 [(In source code)](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helper-functions.nls.nlogo#L86-L87 )
 
 
 2. The document settings would be: 
 
   create-documents 200 [documents-setup 1 [0]]
 
-  create-documents 200 [documents-setup 1 [1]]
-
+  create-documents 200 [documents-setup 1 [1]]  [In source code](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L15-L16)
 
 3.   And other agent settings would be:
  
@@ -36,6 +34,7 @@ https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helpe
     create-peer-similarity-profiles 42 [profiles-setup k m 1 [1] green]
     create-peer-popularity-profiles 18 [profiles-setup k m 1 [0] black]
 
+[In source code](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L160-L169)
 
 
 
