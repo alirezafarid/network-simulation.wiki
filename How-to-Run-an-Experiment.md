@@ -10,6 +10,24 @@ open the file "Decentralized-Social-Sharing-Simulator-master/Version 1/helper-fu
  For instance to follow all the settings of the experiment [Peer-popularity and Peer-like-similarity Strategies](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L161-L170)  as in
  ![Settings Example](https://github.com/alirezafarid/network-simulation/blob/master/settingsExample.png):
 
+The document settings would be: 
+
+  create-documents 200 [documents-setup 1 [0]]
+  create-documents 200 [documents-setup 1 [1]]
+
+And other agent settings would be:
+ 
++ For setting 1:
+   create-peer-popularity-profiles 42 [profiles-setup k m 1 [1] green]
+   create-peer-similarity-profiles 18 [profiles-setup k m 1 [0] green]
+ 
++ For setting 2: 
+
+    create-peer-similarity-profiles 42 [profiles-setup k m 1 [1] green]
+    create-peer-popularity-profiles 18 [profiles-setup k m 1 [0] black]
+
+
+
 
 
 
