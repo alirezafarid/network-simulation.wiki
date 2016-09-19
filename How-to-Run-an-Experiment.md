@@ -21,7 +21,7 @@ Value of topK is:
 
  set number-of-iterations 80  
 
- set number-of-agents  60 [(In source code)](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helper-functions.nls.nlogo#L86-L87 )
+ set number-of-agents  60 [(In source code)](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helper-functions.nls.nlogo#L92-L95)
 
 
 2. The document settings are set as: 
