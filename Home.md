@@ -1,6 +1,6 @@
 Welcome to the network-simulation wiki!
 
-Experiments 
+Here is the list of simulated experiments: 
 
  1 Comparison of Strategies for Uniform Taste Consumers
    + [Random and Peer-like-similarity Strategies](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L19-L26)
