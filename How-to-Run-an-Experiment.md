@@ -1,11 +1,11 @@
 ## How to Run an Experiment?
 
 1. Download the source code to a working directory, run Netlogo,and  
-open the file "Decentralized-Social-Sharing-Simulator-master/Version 1/helper-functions.nls.nlogo"
+open the following file in Netlogo: "Decentralized-Social-Sharing-Simulator-master/Version 1/helper-functions.nls.nlogo"
 
-2. Navigate to Negative-Payoff/experiments.nls through Includes section. experiments.nls includes all the experiments listed in the previous page. 
+2. Navigate to Negative-Payoff/experiments.nls through Includes section. experiments.nls file includes all the experiments listed in the previous page. 
 
-3. The setting of the experiments for document agents are written in the beginning of the experiments.nls. In order to run a particular experiment, uncomment the related lines for that experiment and modify the document settings that is desired for that particular experiment.
+3. The setting of the experiments for document agents are written in the beginning of the experiments.nls file. In order to run a particular experiment, uncomment the related lines for that experiment and modify the document settings that is desired for that particular experiment.
 
  For instance to follow all the settings of the experiment [Peer-popularity and Peer-like-similarity Strategies](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L161-L170)  as in
  ![Settings Example](https://github.com/alirezafarid/network-simulation/blob/master/settingsExample.png):
@@ -24,7 +24,7 @@ Value of topK is:
  set number-of-agents  60 [(In source code)](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helper-functions.nls.nlogo#L86-L87 )
 
 
-2. The document settings at set as: 
+2. The document settings are set as: 
 
   create-documents 200 [documents-setup 1 [0]]
 
