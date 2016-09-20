@@ -11,40 +11,39 @@ open the following file in Netlogo: "Decentralized-Social-Sharing-Simulator-mast
  ![Settings Example](https://github.com/alirezafarid/network-simulation/blob/master/settingsExample.png):
 
 
-Value of topK is:
-[let k 5]
+* Value of topK is:
+ [let k 5]
 (https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L12)
 
+* The number of iterations and total number of peer agents are set as: 
+
+ + set number-of-iterations 80  
+
+ + set number-of-agents  60 [(In source code)](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helper-functions.nls.nlogo#L92-L95)
 
 
-1. The number of iterations and total number of peer agents are set as: 
+* The document settings are set as: 
 
- set number-of-iterations 80  
+  + create-documents 200 [documents-setup 1 [0]]
 
- set number-of-agents  60 [(In source code)](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/helper-functions.nls.nlogo#L92-L95)
+  + create-documents 200 [documents-setup 1 [1]]  [In source code](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L15-L16)
 
-
-2. The document settings are set as: 
-
-  create-documents 200 [documents-setup 1 [0]]
-
-  create-documents 200 [documents-setup 1 [1]]  [In source code](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L15-L16)
-
-3.   And other agent settings are set as :
+*  And other agent settings are set as :
  
-+ For setting 1:
+  + For setting 1:
 
-   create-peer-popularity-profiles 42 [profiles-setup k m 1 [1] green]
+     create-peer-popularity-profiles 42 [profiles-setup k m 1 [1] green]
 
-   create-peer-similarity-profiles 18 [profiles-setup k m 1 [0] green]
+    create-peer-similarity-profiles 18 [profiles-setup k m 1 [0] green]
  
-+ For setting 2: 
+  + For setting 2: 
 
-    create-peer-similarity-profiles 42 [profiles-setup k m 1 [1] green]
+      create-peer-similarity-profiles 42 [profiles-setup k m 1 [1] green]
 
-    create-peer-popularity-profiles 18 [profiles-setup k m 1 [0] black] [In source code](https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L160-L169)
+      create-peer-popularity-profiles 18 [profiles-setup k m 1 [0] black] [In source code]  (https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L160-L169)
 
-4. Change the name of the breeds to the one relevant to the experience in plot interface and [plot.nsl](
+
+ 4.   Change the name of the breeds to the one relevant to the experience in plot interface and [plot.nsl](
 https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/plot.nls#L8-L9
 ) file. 
 
