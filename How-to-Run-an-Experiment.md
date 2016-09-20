@@ -43,7 +43,7 @@ open the following file in Netlogo: "Decentralized-Social-Sharing-Simulator-mast
       create-peer-popularity-profiles 18 [profiles-setup k m 1 [0] black] [In source code]  (https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/experiments.nls#L160-L169)
 
 
- 4.   Change the name of the breeds to the one relevant to the experience in plot interface and [plot.nsl](
+ Finally,  Change the name of the breeds to the one relevant to the experience in plot interface and [plot.nsl](
 https://github.com/alirezafarid/network-simulation/blob/master/Version%201/Negative-Payoff/plot.nls#L8-L9
 ) file. 
 
